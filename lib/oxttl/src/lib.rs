@@ -23,6 +23,6 @@ pub use crate::trig::{TriGParser, TriGSerializer};
 pub use crate::turtle::{TurtleParser, TurtleSerializer};
 
 pub(crate) const MIN_BUFFER_SIZE: usize = 4096;
-pub(crate) const MAX_BUFFER_SIZE: usize = 4096 * 4096;
+pub(crate) const MAX_BUFFER_SIZE: usize = usize::MAX;
 #[expect(clippy::decimal_literal_representation)]
 pub(crate) const MIN_PARALLEL_CHUNK_SIZE: usize = 16384;
